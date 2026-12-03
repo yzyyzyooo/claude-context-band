@@ -1,0 +1,6 @@
+{
+  "name": "context-band",
+  "version": "0.1.0",
+  "description": "Band above the prompt showing context window fill; /ctx; suggests a new session at 70%",
+  "types": "./types/index.d.ts"
+}

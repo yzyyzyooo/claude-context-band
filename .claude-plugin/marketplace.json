@@ -1,0 +1,13 @@
+{
+  "name": "claude-context-band",
+  "owner": {
+    "name": "yzyyzyooo"
+  },
+  "plugins": [
+    {
+      "name": "context-band",
+      "source": "./",
+      "description": "Context window fill above the prompt; /ctx; suggests a new session at 70%."
+    }
+  ]
+}
